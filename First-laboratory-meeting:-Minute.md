@@ -19,5 +19,5 @@ During this first meeting, we finished our first task of modifying the README.md
 
 ### To do:
 - Modify the README.md to include the emails of the participants. ([Issue](https://github.com/Arquisoft/wichat_en1a/issues/3))
-- Research of previous year projects and documentation to take inspiration.
+- Research of previous year projects and documentation to take inspiration.([Issue](https://github.com/Arquisoft/wichat_en1a/issues/4))
 - Research branch strategies regarding task management.([Issue](https://github.com/Arquisoft/wichat_en1a/issues/1))
