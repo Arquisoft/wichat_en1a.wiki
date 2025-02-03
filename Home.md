@@ -1,5 +1,5 @@
 # Welcome to the wichat_en1a wiki!
-Please refer to the README for further information!
+Please refer to the [README](https://github.com/Arquisoft/wichat_en1a/blob/master/README.md) for further information!
 # Contributors
 Contributor | Contact
 -- | -- 
