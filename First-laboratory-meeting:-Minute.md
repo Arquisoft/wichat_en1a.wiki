@@ -18,6 +18,6 @@ During this first meeting, we finished our first task of modifying the README.md
 - Decided to be flexible in terms of work division (front-end and back-end), but with tendency to fall into one of the two.
 
 ### To do:
-- Modify the README.md to include the emails of the participants.
+- Modify the README.md to include the emails of the participants. ([Issue](https://github.com/Arquisoft/wichat_en1a/issues/3))
 - Research of previous year projects and documentation to take inspiration.
-- Research branch strategies regarding task management.
+- Research branch strategies regarding task management.([Issue](https://github.com/Arquisoft/wichat_en1a/issues/1))
