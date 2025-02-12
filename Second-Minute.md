@@ -24,8 +24,8 @@ Contributor | Role
 -- | -- 
 Miguel Álvarez Hernández | Backend
 Marcos Losada García | Backend
-Javier Carrasco Arango | Frontend
 María Rodríguez Gómara| Backend
+Javier Carrasco Arango | Frontend
 Vicente Megido García | Frontend
 
 ### To do:
