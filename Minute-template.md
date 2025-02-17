@@ -1,6 +1,10 @@
-The title of the Minute should be "Minute date/2025"
-The title is generaliced. (remove "mandatory" if necessary)
+The title of the Minute should be "Minute date/2025".
+
+The title is generalized. (remove "mandatory" if necessary)
+
 Swap or remove the participants to suit the meeting.
+
+Copy the following into the meeting and modify it to suit the meeting's requirements.
 ```
 # ==num== mandatory meeting
 Start time: 12:40, ==date==/2025
