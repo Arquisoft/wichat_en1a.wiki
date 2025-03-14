@@ -9,9 +9,10 @@ Javier Carrasco Arango | <a href="https://github.com/Slavencer"><img src="https:
 María Rodríguez Gómara| <a href="https://github.com/uo294039"><img src="https://img.shields.io/badge/María_Rodríguez-blue"></a> | UO294039@uniovi.es
 Vicente Megido García | <a href="https://github.com/uo294013"><img src="https://img.shields.io/badge/Vicente_Megido-white"></a> | UO294013@uniovi.es
 # Minutes
-1. [03/02/2025](https://github.com/Arquisoft/wichat_en1a/wiki/First-laboratory-meeting:-Minute-03-02-2025)
-2. [10/02/2025](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-10-02-2025)
-3. [17/02/2025](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-17-02-2025)
-4. [24/02/2025](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-24-02-2025)
-5. [03/03/2025](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-03-03-2025)
-6. [10/03/2025](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-10-03-2025)
+1. [03/02/2025 - Mandatory 1](https://github.com/Arquisoft/wichat_en1a/wiki/First-laboratory-meeting:-Minute-03-02-2025)
+2. [10/02/2025 - Mandatory 2](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-10-02-2025)
+3. [17/02/2025 - Mandatory 3](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-17-02-2025)
+4. [24/02/2025 - Mandatory 4](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-24-02-2025)
+5. [03/03/2025 - Mandatory 5](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-03-03-2025)
+6. [10/03/2025 - Mandatory 6](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-10-03-2025)
+7. [14/03/2025 - Redesigning the system](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-14-03-2025)
