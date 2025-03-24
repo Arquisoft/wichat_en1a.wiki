@@ -18,3 +18,4 @@ Vicente Megido García | <a href="https://github.com/uo294013"><img src="https:/
 7. [14/03/2025 - Redesigning the system](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-14-03-2025)v
 8. [17/03/2025 - Mandatory 7](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-17-03-2025)
 8. [19/03/2025 - Extra Meeting](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-19-03-2025)
+8. [24/03/2025 - Mandatory 8](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-24-03-2025)
