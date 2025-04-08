@@ -77,7 +77,7 @@ The deploy action is the following:
 deploy:
     name: Deploy over SSH
     runs-on: ubuntu-latest
-    needs: [docker-push-userservice,docker-push-authservice,docker-push-llmservice,docker-push-gatewayservice,docker-push-webapp]
+    needs: [docker-push-userservice,docker-push-authservice,docker-push-llmservice,docker-push-questionservice,docker-push-gameservice,docker-push-gatewayservice,docker-push-webapp]
     steps:
     - name: Deploy over SSH
       uses: fifsky/ssh-action@master
@@ -88,6 +88,9 @@ deploy:
         command: |
           wget https://raw.githubusercontent.com/arquisoft/wichat_en1a/master/docker-compose.yml -O docker-compose.yml
           docker compose --profile prod down
+          echo "LLM_API_KEY=${{ secrets.LLM_API_KEY }}" > .env
+          echo "GATEWAY_SERVICE_URL=${{ secrets.GATEWAY_SERVICE_URL }}" >> .env
+          echo "DEPLOY_DOMAIN=${{ secrets.DEPLOY_DOMAIN }}" >> .env
           docker compose --profile prod up -d --pull always
 ```
 
@@ -95,5 +98,8 @@ This action uses three secrets that must be configured in the repository:
 - DEPLOY_HOST: IP of the remote machine.
 - DEPLOY_USER: user with permission to execute the commands in the remote machine.
 - DEPLOY_KEY: key to authenticate the user in the remote machine.
+- LLM_API_KEY: token to authenticate all calls to the LLM.
+- GATEWAY_SERVICE_URL: It's optional, would change where the webapp sends its requests. Bear in mind that it should only be used to change the port, as modifying the url would lead to a CORS error.
+- DEPLOY_DOMAIN: again optional, in case you are using a domain name, to avoid CORS failing.
 
 Note that this action logs in the remote machine and downloads the docker-compose file from the repository and launches it. Obviously, previous actions have been executed which have uploaded the docker images to the GitHub Packages repository.
