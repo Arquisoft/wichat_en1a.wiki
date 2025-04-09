@@ -9,7 +9,7 @@ Javier Carrasco Arango | <a href="https://github.com/Slavencer"><img src="https:
 María Rodríguez Gómara| <a href="https://github.com/uo294039"><img src="https://img.shields.io/badge/María_Rodríguez-blue"></a> | UO294039@uniovi.es
 Vicente Megido García | <a href="https://github.com/uo294013"><img src="https://img.shields.io/badge/Vicente_Megido-white"></a> | UO294013@uniovi.es
 # Feedback
-[release v1.0, initial user feedback](https://github.com/Arquisoft/wichat_en1a/wiki/feedback1.0.9)
+[release v1.0, initial user feedback](https://github.com/Arquisoft/wichat_en1a/wiki/feedback-for-v1.0.9)
 # Minutes
 1. [03/02/2025 - Mandatory 1](https://github.com/Arquisoft/wichat_en1a/wiki/First-laboratory-meeting:-Minute-03-02-2025)
 2. [10/02/2025 - Mandatory 2](https://github.com/Arquisoft/wichat_en1a/wiki/Minute-10-02-2025)
