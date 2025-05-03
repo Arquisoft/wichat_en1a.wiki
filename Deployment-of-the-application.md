@@ -79,19 +79,47 @@ deploy:
     runs-on: ubuntu-latest
     needs: [docker-push-userservice,docker-push-authservice,docker-push-llmservice,docker-push-questionservice,docker-push-gameservice,docker-push-gatewayservice,docker-push-webapp]
     steps:
-    - name: Deploy over SSH
-      uses: fifsky/ssh-action@master
-      with:
-        host: ${{ secrets.DEPLOY_HOST }}
-        user: ${{ secrets.DEPLOY_USER }}
-        key: ${{ secrets.DEPLOY_KEY }}
-        command: |
-          wget https://raw.githubusercontent.com/arquisoft/wichat_en1a/master/docker-compose.yml -O docker-compose.yml
-          docker compose --profile prod down
-          echo "LLM_API_KEY=${{ secrets.LLM_API_KEY }}" > .env
-          echo "GATEWAY_SERVICE_URL=${{ secrets.GATEWAY_SERVICE_URL }}" >> .env
-          echo "DEPLOY_DOMAIN=${{ secrets.DEPLOY_DOMAIN }}" >> .env
-          docker compose --profile prod up -d --pull always
+      - name: Checkout code
+        uses: actions/checkout@v4
+        
+      - name: Upload Prometheus config to server
+        uses: appleboy/scp-action@master
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_KEY }}
+          source: "./gatewayservice/monitoring/prometheus/"
+          target: "~/"
+          strip_components: 0
+          overwrite: true
+          tar_args: "--no-same-owner --no-same-permissions"
+  
+      - name: Upload Grafana provisioning to server
+        uses: appleboy/scp-action@master
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          username: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_KEY }}
+          source: "./gatewayservice/monitoring/grafana/"
+          target: "~/"
+          strip_components: 0
+          overwrite: true
+          tar_args: "--no-same-owner --no-same-permissions"
+  
+      - name: Deploy over SSH
+        uses: fifsky/ssh-action@master
+        with:
+          host: ${{ secrets.DEPLOY_HOST }}
+          user: ${{ secrets.DEPLOY_USER }}
+          key: ${{ secrets.DEPLOY_KEY }}
+          command: |
+            wget https://raw.githubusercontent.com/arquisoft/wichat_en1a/master/docker-compose.yml -O docker-compose.yml
+            docker compose --profile prod down
+            echo "LLM_API_KEY=${{ secrets.LLM_API_KEY }}" > .env
+            echo "GATEWAY_SERVICE_URL=${{ secrets.GATEWAY_SERVICE_URL }}" >> .env
+            echo "DEPLOY_DOMAIN=${{ secrets.DEPLOY_DOMAIN }}" >> .env
+            echo "GRAFANA_PASS=${{ secrets.GRAFANA_PASS }}" >> .env
+            docker compose --profile prod up -d --pull always
 ```
 
 This action uses three secrets that must be configured in the repository:
@@ -101,5 +129,6 @@ This action uses three secrets that must be configured in the repository:
 - LLM_API_KEY: token to authenticate all calls to the LLM.
 - GATEWAY_SERVICE_URL: It's optional, would change where the webapp sends its requests. Bear in mind that it should only be used to change the port, as modifying the url would lead to a CORS error.
 - DEPLOY_DOMAIN: again optional, in case you are using a domain name, to avoid CORS failing.
+- GRAFANA_PASS: the initial password for the building of grafana. It may fail sometimes, and will default to user admin and password admin. You can change this once logged in.
 
 Note that this action logs in the remote machine and downloads the docker-compose file from the repository and launches it. Obviously, previous actions have been executed which have uploaded the docker images to the GitHub Packages repository.
